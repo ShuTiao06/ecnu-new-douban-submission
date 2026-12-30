@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+
+.deps/
+.pgpass.tmp
+
+# Browser-saved source pages can contain session-specific content; keep them local.
+data/saved_pages/

@@ -1,0 +1,192 @@
+[
+  {
+    "source_url": "https://movie.douban.com/subject/1292052/",
+    "title": "肖申克的救赎 The Shawshank Redemption",
+    "release_year": 1994,
+    "creator": "弗兰克·德拉邦特",
+    "synopsis": "银行家安迪蒙冤入狱，在狱中与瑞德建立友谊，并寻找重获自由的机会。",
+    "source_rating": 9.7,
+    "tags": [
+      "剧情",
+      "犯罪"
+    ],
+    "comments": [
+      "演示用合成短评 1：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1292720/",
+    "title": "阿甘正传 Forrest Gump",
+    "release_year": 1994,
+    "creator": "罗伯特·泽米吉斯",
+    "synopsis": "阿甘在母亲的鼓励下成长，经历人生中的机遇与变迁，始终牵挂儿时好友珍妮。",
+    "source_rating": 9.5,
+    "tags": [
+      "剧情",
+      "爱情"
+    ],
+    "comments": [
+      "演示用合成短评 2：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1291546/",
+    "title": "霸王别姬",
+    "release_year": 1993,
+    "creator": "陈凯歌",
+    "synopsis": "两位京剧演员从少年相伴到舞台成名，关系随着时代与人生变故发生改变。",
+    "source_rating": 9.6,
+    "tags": [
+      "剧情",
+      "爱情",
+      "同性"
+    ],
+    "comments": [
+      "演示用合成短评 3：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1292722/",
+    "title": "泰坦尼克号 Titanic",
+    "release_year": 1997,
+    "creator": "詹姆斯·卡梅隆",
+    "synopsis": "豪华客轮首航途中，来自不同阶层的杰克和罗丝相遇，共同面对海难。",
+    "source_rating": 9.5,
+    "tags": [
+      "剧情",
+      "爱情",
+      "灾难"
+    ],
+    "comments": [
+      "演示用合成短评 4：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1291561/",
+    "title": "千与千寻 千と千尋の神隠し",
+    "release_year": 2001,
+    "creator": "宫崎骏",
+    "synopsis": "千寻误入神秘世界，为解救变成猪的父母而在汤屋工作，并逐渐成长。",
+    "source_rating": 9.4,
+    "tags": [
+      "剧情",
+      "动画",
+      "奇幻"
+    ],
+    "comments": [
+      "演示用合成短评 5：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1889243/",
+    "title": "星际穿越 Interstellar",
+    "release_year": 2014,
+    "creator": "克里斯托弗·诺兰",
+    "synopsis": "地球环境日益恶化，前宇航员库珀参与星际探索，寻找人类新的生存希望。",
+    "source_rating": 9.4,
+    "tags": [
+      "剧情",
+      "科幻",
+      "冒险"
+    ],
+    "comments": [
+      "演示用合成短评 6：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1292063/",
+    "title": "美丽人生 La vita è bella",
+    "release_year": 1997,
+    "creator": "罗伯托·贝尼尼",
+    "synopsis": "犹太青年圭多与家人经历战争，父亲用想象力保护年幼儿子。",
+    "source_rating": 9.5,
+    "tags": [
+      "剧情",
+      "喜剧",
+      "爱情",
+      "战争"
+    ],
+    "comments": [
+      "演示用合成短评 7：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1295644/",
+    "title": "这个杀手不太冷 Léon",
+    "release_year": 1994,
+    "creator": "吕克·贝松",
+    "synopsis": "职业杀手里昂收留了遭遇家庭变故的邻居女孩马蒂尔达。",
+    "source_rating": 9.4,
+    "tags": [
+      "剧情",
+      "动作",
+      "犯罪"
+    ],
+    "comments": [
+      "演示用合成短评 8：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/3541415/",
+    "title": "盗梦空间 Inception",
+    "release_year": 2010,
+    "creator": "克里斯托弗·诺兰",
+    "synopsis": "擅长进入他人梦境的柯布接受任务，与团队进入多层梦境展开行动。",
+    "source_rating": 9.4,
+    "tags": [
+      "剧情",
+      "科幻",
+      "悬疑",
+      "冒险"
+    ],
+    "comments": [
+      "演示用合成短评 9：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1292064/",
+    "title": "楚门的世界 The Truman Show",
+    "release_year": 1998,
+    "creator": "彼得·威尔",
+    "synopsis": "楚门发现日常生活中不断出现异常，开始追寻自己所处世界的真相。",
+    "source_rating": 9.4,
+    "tags": [
+      "剧情",
+      "科幻"
+    ],
+    "comments": [
+      "演示用合成短评 10：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1295124/",
+    "title": "辛德勒的名单 Schindler's List",
+    "release_year": 1993,
+    "creator": "史蒂文·斯皮尔伯格",
+    "synopsis": "二战时期，德国商人辛德勒设法保护在其工厂工作的犹太人。",
+    "source_rating": 9.5,
+    "tags": [
+      "剧情",
+      "历史",
+      "战争"
+    ],
+    "comments": [
+      "演示用合成短评 11：用于测试评论展示。"
+    ]
+  },
+  {
+    "source_url": "https://movie.douban.com/subject/1292001/",
+    "title": "海上钢琴师 La leggenda del pianista sull'oceano",
+    "release_year": 1998,
+    "creator": "朱塞佩·托纳多雷",
+    "synopsis": "天才钢琴师一生在远洋客轮上生活，他的故事由朋友回忆展开。",
+    "source_rating": 9.3,
+    "tags": [
+      "剧情",
+      "音乐"
+    ],
+    "comments": [
+      "演示用合成短评 12：用于测试评论展示。"
+    ]
+  }
+]
