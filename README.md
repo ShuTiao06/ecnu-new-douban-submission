@@ -28,3 +28,5 @@ python app.py
 ## 测试与设计
 
 建立独立的空测试数据库，执行 schema.sql，配置 TEST_DATABASE_URL 和认证后运行 `python -m unittest discover -s tests -v`。原始页面未公开，相关可选测试会跳过。数据库关系、约束、统计及接口分别见 docs/数据库设计.md 和 docs/接口文档.md；历史测试记录与公开版验证结果在 docs/测试记录.md。
+
+公开快照已在独立临时 PostgreSQL 14 集群中实际验证：两次导入后为 12 部作品、15 标签、12 条合成短评和 34 条作品标签关系；18 项自动测试中 14 项通过、4 项因未分发原始网页而跳过。真实 HTTP 首页、组合搜索和详情查询通过。详见 docs/测试记录.md 和 docs/公开版验收输出.txt。

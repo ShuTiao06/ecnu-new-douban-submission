@@ -1,0 +1,23 @@
+test_clean_preserves_source_and_deduplicates (test_clean_data.CleanDataTests) ... ok
+test_duplicate_url_rejected (test_clean_data.CleanDataTests) ... ok
+test_missing_summary_or_rating_rejected (test_clean_data.CleanDataTests) ... ok
+test_saved_page_id_mismatch_rejected (test_collect.TestParsing) ... ok
+test_untrusted_url_rejected (test_collect.TestParsing) ... ok
+test_utf8_saved_html_bytes (test_collect.TestParsing) ... ok
+test_valid_subject (test_collect.TestParsing) ... ok
+test_verification_page_rejected (test_collect.TestParsing) ... ok
+test_access_controls_and_relationship_views (test_integration.Integration) ... ok
+test_database_constraints_directly (test_integration.Integration) ... ok
+test_full_workflow (test_integration.Integration) ... ok
+test_statistics_and_permissions (test_integration.Integration) ... ok
+test_duplicate_addition_rejected (test_merge.TestMerge) ... ok
+test_merge_is_idempotent_and_preserves_comments (test_merge.TestMerge) ... ok
+test_available_real_pages_collect_and_clean (test_saved_page.MultipleSavedPages) ... skipped 'save at least two additional public subject pages locally before running'
+test_available_real_pages_idempotent_import (test_saved_page.MultipleSavedPages) ... skipped 'save at least two additional public subject pages locally before running'
+test_real_page_cli (test_saved_page.SavedPageIntegration) ... skipped 'save the public subject page locally before running'
+test_real_page_database_import_and_rollback (test_saved_page.SavedPageIntegration) ... skipped 'save the public subject page locally before running'
+
+----------------------------------------------------------------------
+Ran 18 tests in 7.571s
+
+OK (skipped=4)

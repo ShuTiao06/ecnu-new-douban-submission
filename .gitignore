@@ -9,3 +9,4 @@ __pycache__/
 
 # Browser-saved source pages can contain session-specific content; keep them local.
 data/saved_pages/
+`n.local_pg_tmp/
